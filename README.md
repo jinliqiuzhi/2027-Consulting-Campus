@@ -1,8 +1,8 @@
 # 2027 咨询翻译法律校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），共 88 个，每天自动更新。
+最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），共 87 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_consulting_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,13 +50,16 @@
 
 ## 目录
 
-- [咨询/调研](#咨询调研)（72）
-- [翻译](#翻译)（16）
+- [咨询/调研](#咨询调研)（73）
+- [翻译](#翻译)（14）
 
 ## 咨询/调研
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 中国天辰工程 | 战略规划管理岗(000738) | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215174.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 通用环球医疗集团 | 科技成果转化岗（中医药方向）(J21530) | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216134.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 中国环球租赁 | 科技成果转化岗（中医药方向） | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216263.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 顺丰 | 网络规划岗 | 深圳 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214622.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 安永 | CSDC-Consulting-platforms-SAP业务顾问-应届生培养计划-重庆 | 重庆 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213622.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 安永 | CSDC-Consulting-platforms-SAP业务顾问-应届生培养计划-大连 | 大连 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213624.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
@@ -72,7 +75,6 @@
 | 甘肃省建筑设计研究院 | 咨询工程师（校招） | 兰州 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208088.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 致同会计师事务所 | 咨询助理 | 广州 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206384.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 中国—东盟信息港 | 2027届战略培训生 | 南宁 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206863.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
-| 斯凯孚 | 行业战略分析师（上海） | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202165.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 中外运集装箱运输 | 企业规划(J10323) | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200877.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 北京神舟航天软件技术 | AI咨询工程师-政企行业方向-27校招(J10268) | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199295.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 宜宾人才发展集团 | 四川安吉物流集团有限公司-产业规划岗-A000FS | 宜宾 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197146.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
@@ -128,7 +130,6 @@
 | 华润现代服务 | 华润知识产权—科创服务岗（应届生） | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165446.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 中冶建筑研究总院 | 技术咨询工程师-2027校招 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161050.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 中冶建筑研究总院 | 技术咨询工程师-2027校招 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160300.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
-| 字节跳动 | AI战略分析（业务方向：豆包健康&小荷AI医生） - 小荷健康 | 上海 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1167029.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 
 ## 翻译
 
@@ -148,8 +149,6 @@
 | 中国东方电气集团 | 俄语商务技术 | 成都 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1182663.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91) |
 | 中国东方电气集团 | 俄语商务技术 | 成都 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1182646.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91) |
 | 中疆物流 | 法语翻译 | 昌吉回族自治州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165250.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91) |
-| 阳光电源 | 海外项目助理（葡语方向） | — | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91) |
-| 佳都科技 | 项目专员（越南籍/中越双语-2027届） | 广州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157741.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91) |
 
 ## 说明
 
