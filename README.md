@@ -1,8 +1,8 @@
 # 2027 咨询翻译法律校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），共 87 个，每天自动更新。
+最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），共 85 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_consulting_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,7 +50,7 @@
 
 ## 目录
 
-- [咨询/调研](#咨询调研)（73）
+- [咨询/调研](#咨询调研)（71）
 - [翻译](#翻译)（14）
 
 ## 咨询/调研
@@ -128,8 +128,6 @@
 | 中国航天系统科学与工程研究院 | 专利代理 | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1165633.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 天职国际 | IT审计与咨询顾问-27校招(J11562) | 杭州 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166210.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 华润现代服务 | 华润知识产权—科创服务岗（应届生） | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165446.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
-| 中冶建筑研究总院 | 技术咨询工程师-2027校招 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161050.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
-| 中冶建筑研究总院 | 技术咨询工程师-2027校招 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160300.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 
 ## 翻译
 
