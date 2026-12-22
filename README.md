@@ -1,8 +1,8 @@
 # 2027 咨询翻译法律校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届校招，共 **84** 个，每天自动更新。
+最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届校招，共 **91** 个，每天自动更新。
 
-最近更新：**2026-12-21**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>84</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_campus">锦鲤求职 · 咨询翻译法律校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>91</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_campus">锦鲤求职 · 咨询翻译法律校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_campus">
@@ -30,13 +30,18 @@
 
 ## 目录
 
-- [咨询/调研](#咨询调研)（70）
-- [翻译](#翻译)（14）
+- [咨询/调研](#咨询调研)（75）
+- [翻译](#翻译)（16）
 
 ## 咨询/调研
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **vivo** | **[产学研合作经理-27届博士](https://jinliqiuzhi.com/jobs/1217406.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京、东莞、深圳 | 2026-12-21 | — |
+| **中国五洲工程设计集团** | **[数字化总体科研岗(J14316)](https://jinliqiuzhi.com/jobs/1217867.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-21 | — |
+| **集团** | **[战略研究专员](https://jinliqiuzhi.com/jobs/1218684.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 广州 | 2026-12-21 | — |
+| **中国环球租赁** | **[产业创新运营岗（医疗产业化方向）](https://jinliqiuzhi.com/jobs/1218826.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-21 | — |
+| ↳ | **[战略研究岗](https://jinliqiuzhi.com/jobs/1218825.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-21 | — |
 | **中国天辰工程** | **[战略规划管理岗(000738)](https://jinliqiuzhi.com/jobs/1215174.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 天津 | 2026-12-18 | — |
 | **通用环球医疗集团** | **[科技成果转化岗（中医药方向）(J21530)](https://jinliqiuzhi.com/jobs/1216134.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-18 | — |
 | **中国环球租赁** | **[科技成果转化岗（中医药方向）](https://jinliqiuzhi.com/jobs/1216263.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-18 | — |
@@ -112,6 +117,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **酒泉钢铁** | **[英语翻译](https://jinliqiuzhi.com/jobs/1219053.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 酒泉 | 2026-12-21 | — |
+| **中国环球租赁** | **[项目运营岗（医学英语）](https://jinliqiuzhi.com/jobs/1218828.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 北京 | 2026-12-21 | — |
 | **中国交通建设股份有限公司轨道交通分公司** | **[2027届校招中交轨道事业部西班牙语、葡萄牙语等外语岗(J49531)](https://jinliqiuzhi.com/jobs/1209786.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-15 | — |
 | **宇信科技** | **[越南语翻译（驻外）(J13360)](https://jinliqiuzhi.com/jobs/1199931.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-09 | — |
 | **中国水利电力对外** | **[2027届校招中国水利电力对外有限公司葡萄牙语岗(J49463)](https://jinliqiuzhi.com/jobs/1186451.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-03 | — |
