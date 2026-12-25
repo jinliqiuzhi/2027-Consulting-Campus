@@ -1,8 +1,8 @@
 # 2027 咨询翻译法律校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届校招，共 **79** 个，每天自动更新。
+最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届校招，共 **69** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>79</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_campus">锦鲤求职 · 咨询翻译法律校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>69</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_campus">锦鲤求职 · 咨询翻译法律校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_campus">
@@ -30,13 +30,15 @@
 
 ## 目录
 
-- [咨询/调研](#咨询调研)（62）
-- [翻译](#翻译)（17）
+- [咨询/调研](#咨询调研)（51）
+- [翻译](#翻译)（18）
 
 ## 咨询/调研
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **浩鲸科技** | **[业务咨询师（法语）-南京-2027届校招(J18571)](https://jinliqiuzhi.com/jobs/1225044.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 南京 | 2026-12-24 | — |
+| **中国轻工业联合会** | **[政策法规部工作人员](https://jinliqiuzhi.com/jobs/1224720.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-24 | — |
 | **贝壳** | **[风险管理与商业分析【2027届秋招】(J73461)](https://jinliqiuzhi.com/jobs/1223255.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-23 | — |
 | **中国五洲工程设计集团** | **[数字化总体科研岗(J14316)](https://jinliqiuzhi.com/jobs/1217867.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-21 | — |
 | **集团** | **[战略研究专员](https://jinliqiuzhi.com/jobs/1218684.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 广州 | 2026-12-21 | — |
@@ -81,29 +83,17 @@
 | **阿里巴巴** | **[盒马星管培生（战略方向）](https://jinliqiuzhi.com/jobs/1187175.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-12-01 | — |
 | **天健会计师事务所** | **[税务咨询（2027校招）](https://jinliqiuzhi.com/jobs/1203044.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-12-01 | — |
 | **北森** | **[2027届校招-测评交付经理（AI陪练/上海）(J14951)](https://jinliqiuzhi.com/jobs/1179104.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-11-27 | — |
-| **雄安科学园发展集团** | **[技术经理人](https://jinliqiuzhi.com/jobs/1173617.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | — | 2026-11-27 | — |
-| **雄安未来产业技术研究院** | **[产业服务岗 （生命科学领域）](https://jinliqiuzhi.com/jobs/1173608.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | — | 2026-11-27 | — |
-| ↳ | **[产业服务岗 （新材料领域）](https://jinliqiuzhi.com/jobs/1173607.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | — | 2026-11-27 | — |
-| ↳ | **[产业服务岗 （人工智能领域）](https://jinliqiuzhi.com/jobs/1173606.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | — | 2026-11-27 | — |
 | **陕西宝旭网络科技** | **[ERP财务顾问](https://jinliqiuzhi.com/jobs/1180952.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 西安 | 2026-11-27 | — |
 | **中国卫通集团** | **[技术研发岗（项目论证）](https://jinliqiuzhi.com/jobs/1183218.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-27 | — |
 | **中国城市发展规划设计咨询** | **[助理产业分析师](https://jinliqiuzhi.com/jobs/1182966.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-27 | — |
 | **中国卫通集团** | **[技术研发岗（项目论证）](https://jinliqiuzhi.com/jobs/1182824.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-27 | — |
-| **机械工业北京电工技术经济研究所** | **[标准化工程师（环保方向）](https://jinliqiuzhi.com/jobs/1173557.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-26 | — |
-| ↳ | **[电力装备行业研究工程师](https://jinliqiuzhi.com/jobs/1173552.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-26 | — |
-| ↳ | **[标准化工程师（电气方向）](https://jinliqiuzhi.com/jobs/1173550.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-26 | — |
-| **中煤科工集团南京设计研究院** | **[咨询工程师](https://jinliqiuzhi.com/jobs/1172433.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 南京 | 2026-11-26 | — |
-| ↳ | **[咨询工程师](https://jinliqiuzhi.com/jobs/1172139.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 南京 | 2026-11-26 | — |
-| **中交第三航务工程勘察设计院** | **[2027届校招三航院交通工程（技术经济岗）(J49413)](https://jinliqiuzhi.com/jobs/1172266.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-11-26 | — |
-| **冶金工业规划研究院** | **[咨询师（材料方向）](https://jinliqiuzhi.com/jobs/1169889.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-25 | — |
-| **中软信息技术创新** | **[AI应用咨询顾问（博士）](https://jinliqiuzhi.com/jobs/1172149.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-25 | — |
-| **中国经济信息社** | **[中文分析师（国别研究方向）](https://jinliqiuzhi.com/jobs/1171725.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-11-25 | — |
-| ↳ | **[中文分析师（经济方向）](https://jinliqiuzhi.com/jobs/1171724.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | — | 2026-11-25 | — |
+| **机械工业北京电工技术经济研究所** | **[标准化工程师（电气方向）](https://jinliqiuzhi.com/jobs/1173550.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-26 | — |
 
 ## 翻译
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中国矿产资源集团** | **[国际采购部商务经理（翻译）岗（主管）](https://jinliqiuzhi.com/jobs/1224745.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-23 | — |
 | **中核华泰建设** | **[中核华泰-法语翻译（2027届校招）(J31773)](https://jinliqiuzhi.com/jobs/1222870.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-23 | — |
 | **华勤技术** | **[同声传译专员（2027届）](https://jinliqiuzhi.com/jobs/1222143.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 上海 | 2026-12-23 | — |
 | **酒泉钢铁** | **[英语翻译](https://jinliqiuzhi.com/jobs/1219053.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 酒泉 | 2026-12-21 | — |

@@ -1,7 +1,172 @@
 {
-  "updated": "2026-12-24",
-  "from": "2026-11-25",
+  "updated": "2026-12-25",
+  "from": "2026-11-26",
   "jobs": [
+    {
+      "id": 1225044,
+      "title": "业务咨询师（法语）-南京-2027届校招(J18571)",
+      "company": "浩鲸科技",
+      "brand": "浩鲸科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3n2Jhe3z6Bvb2UwlMw39LNen.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://iwhalecloud1.zhiye.com/campus/detail?jobAdId=d05dff76-2a7f-4f7b-9846-89d940c26150",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "IT咨询顾问",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "业务咨询师（法语）-南京-2027届校招(J18571)",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "法语口语",
+        "口头与书面表达能力",
+        "信息收集与逻辑分析能力",
+        "计算机基础技能",
+        "操作系统",
+        "计算机网络",
+        "数据库",
+        "AI基础技能",
+        "skill，agent，mcp的使用方法"
+      ],
+      "posted_at": "2026-12-24T03:15:20",
+      "first_seen_at": "2026-12-24T21:38:21.680873",
+      "last_seen_at": "2026-12-24T21:39:04.473378"
+    },
+    {
+      "id": 1224720,
+      "title": "政策法规部工作人员",
+      "company": "中国轻工业联合会",
+      "brand": "中国轻工业联合会",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3XDtcJOSApbqkZQHQAWdo.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232810617029793790",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "政府/事业单位"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 12000,
+      "salary_max": 20000,
+      "skills": [
+        "文字水平",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-23T16:00:00",
+      "first_seen_at": "2026-12-24T20:56:23.349977",
+      "last_seen_at": "2026-12-24T21:14:15.859207"
+    },
+    {
+      "id": 1224745,
+      "title": "国际采购部商务经理（翻译）岗（主管）",
+      "company": "中国矿产资源集团有限公司",
+      "brand": "中国矿产资源集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232818952856668557",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "翻译"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "口译、翻译等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "交替传译功底",
+        "商务谈判口译",
+        "逻辑思维",
+        "沟通协调",
+        "组织策划",
+        "文字表达能力",
+        "人工智能（AI）基础应用技术",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-23T10:31:19",
+      "first_seen_at": "2026-12-24T20:56:23.349977",
+      "last_seen_at": "2026-12-24T21:13:30.800765"
+    },
     {
       "id": 1223255,
       "title": "风险管理与商业分析【2027届秋招】(J73461)",
@@ -67,7 +232,7 @@
       ],
       "posted_at": "2026-12-23T10:03:46",
       "first_seen_at": "2026-12-23T21:32:22.475469",
-      "last_seen_at": "2026-12-23T21:33:45.744400"
+      "last_seen_at": "2026-12-24T21:36:24.179039"
     },
     {
       "id": 1222870,
@@ -119,7 +284,7 @@
       ],
       "posted_at": "2026-12-23T05:57:21",
       "first_seen_at": "2026-12-23T20:48:51.704654",
-      "last_seen_at": "2026-12-23T21:12:27.822067"
+      "last_seen_at": "2026-12-24T20:50:53.181169"
     },
     {
       "id": 1222143,
@@ -176,7 +341,7 @@
       ],
       "posted_at": "2026-12-23T03:17:44",
       "first_seen_at": "2026-12-23T19:37:32.158360",
-      "last_seen_at": "2026-12-23T19:39:12.228681"
+      "last_seen_at": "2026-12-24T19:37:58.357232"
     },
     {
       "id": 1217867,
@@ -239,7 +404,7 @@
       ],
       "posted_at": "2026-12-21T07:28:34",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-23T19:27:37.285023"
+      "last_seen_at": "2026-12-24T19:29:36.294829"
     },
     {
       "id": 1219053,
@@ -290,7 +455,7 @@
       ],
       "posted_at": "2026-12-21T03:52:34",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1218684,
@@ -405,7 +570,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1218826,
@@ -454,7 +619,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1218825,
@@ -511,7 +676,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1215174,
@@ -567,7 +732,7 @@
       ],
       "posted_at": "2026-12-18T07:21:48",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-23T19:07:43.534484"
+      "last_seen_at": "2026-12-24T19:09:05.514793"
     },
     {
       "id": 1216134,
@@ -628,7 +793,7 @@
       ],
       "posted_at": "2026-12-18T01:47:24",
       "first_seen_at": "2026-12-18T20:46:23.429614",
-      "last_seen_at": "2026-12-23T21:14:23.318083"
+      "last_seen_at": "2026-12-24T21:16:22.752685"
     },
     {
       "id": 1216263,
@@ -686,7 +851,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1214622,
@@ -749,7 +914,7 @@
       ],
       "posted_at": "2026-12-17T10:09:36",
       "first_seen_at": "2026-12-17T20:46:58.390161",
-      "last_seen_at": "2026-12-23T21:06:21.940283"
+      "last_seen_at": "2026-12-24T20:32:53.026149"
     },
     {
       "id": 1213622,
@@ -823,7 +988,7 @@
       ],
       "posted_at": "2026-12-17T03:44:03",
       "first_seen_at": "2026-12-17T19:20:47.997586",
-      "last_seen_at": "2026-12-23T19:19:39.929959"
+      "last_seen_at": "2026-12-24T19:18:54.716166"
     },
     {
       "id": 1213624,
@@ -897,7 +1062,7 @@
       ],
       "posted_at": "2026-12-17T03:29:55",
       "first_seen_at": "2026-12-17T19:20:47.997586",
-      "last_seen_at": "2026-12-23T19:19:39.929959"
+      "last_seen_at": "2026-12-24T19:18:54.716166"
     },
     {
       "id": 1211477,
@@ -952,7 +1117,7 @@
       ],
       "posted_at": "2026-12-16T08:12:56",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-23T19:24:58.531426"
+      "last_seen_at": "2026-12-24T19:26:47.739082"
     },
     {
       "id": 1211434,
@@ -1007,7 +1172,7 @@
       ],
       "posted_at": "2026-12-16T08:12:56",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-23T19:21:41.571843"
+      "last_seen_at": "2026-12-24T19:23:41.489690"
     },
     {
       "id": 1211482,
@@ -1056,7 +1221,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-23T19:24:58.531426"
+      "last_seen_at": "2026-12-24T19:26:47.739082"
     },
     {
       "id": 1211480,
@@ -1105,7 +1270,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-23T19:24:58.531426"
+      "last_seen_at": "2026-12-24T19:26:47.739082"
     },
     {
       "id": 1211439,
@@ -1154,7 +1319,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-23T19:21:41.571843"
+      "last_seen_at": "2026-12-24T19:23:41.489690"
     },
     {
       "id": 1211437,
@@ -1203,7 +1368,7 @@
       "skills": [],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-23T19:21:41.571843"
+      "last_seen_at": "2026-12-24T19:23:41.489690"
     },
     {
       "id": 1209786,
@@ -1252,7 +1417,7 @@
       ],
       "posted_at": "2026-12-15T06:32:23",
       "first_seen_at": "2026-12-15T20:17:07.463398",
-      "last_seen_at": "2026-12-23T20:38:48.806930"
+      "last_seen_at": "2026-12-24T20:42:52.070699"
     },
     {
       "id": 1210406,
@@ -1305,7 +1470,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1209003,
@@ -1366,7 +1531,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-23T19:19:42.839832"
+      "last_seen_at": "2026-12-24T19:21:40.460756"
     },
     {
       "id": 1208618,
@@ -1426,7 +1591,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:07:45.211241",
-      "last_seen_at": "2026-12-23T19:06:30.807838"
+      "last_seen_at": "2026-12-24T19:07:32.920682"
     },
     {
       "id": 1208088,
@@ -1478,7 +1643,7 @@
       "skills": [],
       "posted_at": "2026-12-14T06:58:21",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1206384,
@@ -1529,7 +1694,7 @@
       "skills": [],
       "posted_at": "2026-12-14T06:42:59",
       "first_seen_at": "2026-12-14T19:13:19.167621",
-      "last_seen_at": "2026-12-23T19:48:53.753686"
+      "last_seen_at": "2026-12-24T19:51:31.310286"
     },
     {
       "id": 1206863,
@@ -1588,7 +1753,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:25:18.117418",
-      "last_seen_at": "2026-12-23T19:25:21.405976"
+      "last_seen_at": "2026-12-24T19:27:19.213188"
     },
     {
       "id": 1199931,
@@ -1639,7 +1804,7 @@
       ],
       "posted_at": "2026-12-09T05:50:51",
       "first_seen_at": "2026-12-09T20:02:19.159432",
-      "last_seen_at": "2026-12-23T22:20:22.133257"
+      "last_seen_at": "2026-12-24T22:23:05.604905"
     },
     {
       "id": 1200877,
@@ -1693,7 +1858,7 @@
       ],
       "posted_at": "2026-12-09T02:48:51",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1199295,
@@ -1756,7 +1921,7 @@
       ],
       "posted_at": "2026-12-09T01:42:20",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-23T19:22:56.592288"
+      "last_seen_at": "2026-12-24T19:24:37.910773"
     },
     {
       "id": 1199677,
@@ -1808,7 +1973,7 @@
       ],
       "posted_at": "2026-12-08T03:48:53",
       "first_seen_at": "2026-12-09T19:45:47.178581",
-      "last_seen_at": "2026-12-23T19:19:33.747300"
+      "last_seen_at": "2026-12-24T19:17:20.632141"
     },
     {
       "id": 1197271,
@@ -1874,7 +2039,7 @@
       ],
       "posted_at": "2026-12-08T00:58:10",
       "first_seen_at": "2026-12-08T19:41:25.108477",
-      "last_seen_at": "2026-12-23T19:27:53.892534"
+      "last_seen_at": "2026-12-24T19:29:53.564742"
     },
     {
       "id": 1195941,
@@ -1931,7 +2096,7 @@
       ],
       "posted_at": "2026-12-07T14:32:17",
       "first_seen_at": "2026-12-07T20:58:51.039444",
-      "last_seen_at": "2026-12-23T20:55:02.574911"
+      "last_seen_at": "2026-12-24T20:51:08.315790"
     },
     {
       "id": 1194696,
@@ -1990,7 +2155,7 @@
       ],
       "posted_at": "2026-12-07T14:32:17",
       "first_seen_at": "2026-12-07T19:26:11.061396",
-      "last_seen_at": "2026-12-23T19:28:50.606308"
+      "last_seen_at": "2026-12-24T19:13:33.454792"
     },
     {
       "id": 1195845,
@@ -2044,7 +2209,7 @@
       ],
       "posted_at": "2026-12-07T07:39:24",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1194781,
@@ -2098,7 +2263,7 @@
       ],
       "posted_at": "2026-12-07T07:27:18",
       "first_seen_at": "2026-12-07T19:29:55.102142",
-      "last_seen_at": "2026-12-23T19:22:56.592288"
+      "last_seen_at": "2026-12-24T19:24:37.910773"
     },
     {
       "id": 1194783,
@@ -2156,7 +2321,7 @@
       ],
       "posted_at": "2026-12-07T07:25:34",
       "first_seen_at": "2026-12-07T19:29:55.102142",
-      "last_seen_at": "2026-12-23T19:22:56.592288"
+      "last_seen_at": "2026-12-24T19:24:37.910773"
     },
     {
       "id": 1195686,
@@ -2222,7 +2387,7 @@
       ],
       "posted_at": "2026-12-07T03:33:02",
       "first_seen_at": "2026-12-07T20:49:26.237040",
-      "last_seen_at": "2026-12-23T20:26:39.444094"
+      "last_seen_at": "2026-12-24T20:30:39.905350"
     },
     {
       "id": 1186451,
@@ -2268,7 +2433,7 @@
       ],
       "posted_at": "2026-12-03T09:26:44",
       "first_seen_at": "2026-12-03T16:47:35.922378",
-      "last_seen_at": "2026-12-23T20:38:48.806930"
+      "last_seen_at": "2026-12-24T20:42:52.070699"
     },
     {
       "id": 1191279,
@@ -2321,7 +2486,7 @@
       "skills": [],
       "posted_at": "2026-12-03T07:03:06",
       "first_seen_at": "2026-12-03T19:32:49.443788",
-      "last_seen_at": "2026-12-23T22:14:39.071166"
+      "last_seen_at": "2026-12-24T22:16:36.158598"
     },
     {
       "id": 1184257,
@@ -2391,7 +2556,7 @@
       ],
       "posted_at": "2026-12-03T03:13:35",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-23T19:07:26.234437"
+      "last_seen_at": "2026-12-24T19:09:38.919282"
     },
     {
       "id": 1184260,
@@ -2457,7 +2622,7 @@
       ],
       "posted_at": "2026-12-03T03:13:11",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-23T19:07:26.234437"
+      "last_seen_at": "2026-12-24T19:09:38.919282"
     },
     {
       "id": 1184261,
@@ -2522,7 +2687,7 @@
       ],
       "posted_at": "2026-12-03T03:12:44",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-23T19:07:26.234437"
+      "last_seen_at": "2026-12-24T19:09:38.919282"
     },
     {
       "id": 1185647,
@@ -2572,7 +2737,7 @@
       "skills": [],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-23T19:19:42.839832"
+      "last_seen_at": "2026-12-24T19:21:40.460756"
     },
     {
       "id": 1184025,
@@ -2625,7 +2790,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:04:53.618643",
-      "last_seen_at": "2026-12-23T19:06:30.807838"
+      "last_seen_at": "2026-12-24T19:07:32.920682"
     },
     {
       "id": 1188059,
@@ -2684,7 +2849,7 @@
       ],
       "posted_at": "2026-12-03T02:26:15",
       "first_seen_at": "2026-12-03T17:54:56.820443",
-      "last_seen_at": "2026-12-23T21:16:22.577929"
+      "last_seen_at": "2026-12-24T21:20:23.736122"
     },
     {
       "id": 1184255,
@@ -2751,7 +2916,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-23T19:07:26.234437"
+      "last_seen_at": "2026-12-24T19:09:38.919282"
     },
     {
       "id": 1186785,
@@ -2808,7 +2973,7 @@
       ],
       "posted_at": "2026-12-01T06:42:39",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-23T20:48:51.704654"
+      "last_seen_at": "2026-12-24T20:50:53.181169"
     },
     {
       "id": 1186218,
@@ -2883,7 +3048,7 @@
       ],
       "posted_at": "2026-12-01T01:52:35.907000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-23T19:27:11.991799"
+      "last_seen_at": "2026-12-24T19:25:14.197565"
     },
     {
       "id": 1184417,
@@ -2937,7 +3102,7 @@
       ],
       "posted_at": "2026-12-01T00:00:00",
       "first_seen_at": "2026-12-03T16:08:46.959752",
-      "last_seen_at": "2026-12-23T19:07:06.122234"
+      "last_seen_at": "2026-12-24T19:08:11.587592"
     },
     {
       "id": 1186242,
@@ -3005,7 +3170,7 @@
       ],
       "posted_at": "2026-11-30T22:42:19.537000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-23T19:27:11.991799"
+      "last_seen_at": "2026-12-24T19:25:14.197565"
     },
     {
       "id": 1187175,
@@ -3066,7 +3231,7 @@
       ],
       "posted_at": "2026-11-30T17:46:45",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-23T19:46:23.093935"
+      "last_seen_at": "2026-12-24T20:05:03.393533"
     },
     {
       "id": 1203044,
@@ -3121,7 +3286,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-10T21:16:00.117939",
-      "last_seen_at": "2026-12-23T20:21:17.930531"
+      "last_seen_at": "2026-12-24T20:30:42.885409"
     },
     {
       "id": 1179104,
@@ -3180,187 +3345,7 @@
       ],
       "posted_at": "2026-11-27T11:17:05",
       "first_seen_at": "2026-11-27T22:38:04.230887",
-      "last_seen_at": "2026-12-23T20:03:00.897290"
-    },
-    {
-      "id": 1173617,
-      "title": "技术经理人",
-      "company": "雄安科学园发展集团有限公司",
-      "brand": "雄安科学园发展集团",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228779850855354081",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "材料科学与工程",
-        "电子信息类",
-        "人工智能",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机科学与技术、电子信息、控制科学与工程、航空宇航科学与技术、材料科学、人工智能、技术转移、知识产权管理等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "技术理解力和跨学科学习能力",
-        "前沿技术（如AI、无人机、北斗等）的核心价值与商业逻辑",
-        "商务沟通",
-        "项目统筹",
-        "公文写作能力",
-        "国家及地方产业扶持政策"
-      ],
-      "posted_at": "2026-11-27T09:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1173608,
-      "title": "产业服务岗 （生命科学领域）",
-      "company": "雄安未来产业技术研究院",
-      "brand": "雄安未来产业技术研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3j8O8H1AXhxC1qnj0IIMawU.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228794851397734082",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "市场调研",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "公共事业",
-        "政府/事业单位"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "药物研发（从靶点验证到临床前研究）",
-        "生物技术或医疗器械开发的基本流程、关键节点与法规要求"
-      ],
-      "posted_at": "2026-11-27T09:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1173607,
-      "title": "产业服务岗 （新材料领域）",
-      "company": "雄安未来产业技术研究院",
-      "brand": "雄安未来产业技术研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3j8O8H1AXhxC1qnj0IIMawU.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228794896343895761",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "战略咨询",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "公共事业",
-        "政府/事业单位"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "新材料从研发到产业化的一般规律、关键环节（如配方、工艺、放大生产、检测认证等）和主要挑战"
-      ],
-      "posted_at": "2026-11-27T09:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1173606,
-      "title": "产业服务岗 （人工智能领域）",
-      "company": "雄安未来产业技术研究院",
-      "brand": "雄安未来产业技术研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3j8O8H1AXhxC1qnj0IIMawU.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228794914647838433",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "战略咨询",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "公共事业",
-        "政府/事业单位"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "机器学习、深度学习等主流AI技术的基本原理、应用场景与发展趋势"
-      ],
-      "posted_at": "2026-11-27T09:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:05:03.140136"
     },
     {
       "id": 1180952,
@@ -3414,7 +3399,7 @@
       ],
       "posted_at": "2026-11-27T04:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1183218,
@@ -3470,7 +3455,7 @@
       "skills": [],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:40:06.355847",
-      "last_seen_at": "2026-12-23T19:01:23.957892"
+      "last_seen_at": "2026-12-24T19:01:25.434692"
     },
     {
       "id": 1182966,
@@ -3527,7 +3512,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:21:36.629037",
-      "last_seen_at": "2026-12-23T19:25:07.403076"
+      "last_seen_at": "2026-12-24T19:27:04.872031"
     },
     {
       "id": 1182824,
@@ -3582,7 +3567,7 @@
       "skills": [],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:14:51.661800",
-      "last_seen_at": "2026-12-23T19:22:56.592288"
+      "last_seen_at": "2026-12-24T19:24:37.910773"
     },
     {
       "id": 1182796,
@@ -3639,7 +3624,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:13:41.447872",
-      "last_seen_at": "2026-12-23T19:07:43.534484"
+      "last_seen_at": "2026-12-24T19:09:05.514793"
     },
     {
       "id": 1182689,
@@ -3701,7 +3686,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:09:32.839470",
-      "last_seen_at": "2026-12-23T19:11:32.365655"
+      "last_seen_at": "2026-12-24T19:13:29.767250"
     },
     {
       "id": 1182679,
@@ -3762,7 +3747,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:09:01.942889",
-      "last_seen_at": "2026-12-23T19:09:51.821761"
+      "last_seen_at": "2026-12-24T19:11:53.591500"
     },
     {
       "id": 1182673,
@@ -3824,7 +3809,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:08:35.136969",
-      "last_seen_at": "2026-12-23T19:09:43.836168"
+      "last_seen_at": "2026-12-24T19:11:45.332301"
     },
     {
       "id": 1182663,
@@ -3886,7 +3871,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:07:50.436021",
-      "last_seen_at": "2026-12-23T19:09:34.817643"
+      "last_seen_at": "2026-12-24T19:11:31.611888"
     },
     {
       "id": 1182646,
@@ -3947,116 +3932,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:06:30.642555",
-      "last_seen_at": "2026-12-23T19:09:13.369297"
-    },
-    {
-      "id": 1173557,
-      "title": "标准化工程师（环保方向）",
-      "company": "机械工业北京电工技术经济研究所",
-      "brand": "机械工业北京电工技术经济研究所",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F8QoL1BiM4z31Z6tZ1VO4GR.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228772825916247771",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "环境科学",
-        "安全科学与工程类"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "环境科学、安全科学、化学工程等相关专业，硕士研究生及以上学历",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "常用办公软件",
-        "文字处理能力"
-      ],
-      "posted_at": "2026-11-26T00:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1173552,
-      "title": "电力装备行业研究工程师",
-      "company": "机械工业北京电工技术经济研究所",
-      "brand": "机械工业北京电工技术经济研究所",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3F8QoL1BiM4z31Z6tZ1VO4GR.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228774163697897186",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "市场调研",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "机械类",
-        "能源动力类",
-        "电气类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "电气类、机械类、能源动力类等相关专业，硕士研究生及以上学历",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "常用办公软件",
-        "文字处理能力",
-        "科学研究及行业发展报告",
-        "人际沟通能力"
-      ],
-      "posted_at": "2026-11-26T00:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
+      "last_seen_at": "2026-12-24T19:11:09.735475"
     },
     {
       "id": 1173550,
@@ -4110,398 +3986,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1172433,
-      "title": "咨询工程师",
-      "company": "中煤科工集团南京设计研究院有限公司",
-      "brand": "中煤科工集团南京设计研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ym2aD1ilBjG3KOUyX2748aG.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228650539557064419",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "工程咨询",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-25T17:18:45",
-      "first_seen_at": "2026-11-25T20:52:01.257379",
-      "last_seen_at": "2026-12-23T19:06:30.807838"
-    },
-    {
-      "id": 1172139,
-      "title": "咨询工程师",
-      "company": "中煤科工集团南京设计研究院有限公司",
-      "brand": "中煤科工集团南京设计研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228650539557064419",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "工程咨询",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-25T17:18:45",
-      "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-23T19:19:42.839832"
-    },
-    {
-      "id": 1172266,
-      "title": "2027届校招三航院交通工程（技术经济岗）(J49413)",
-      "company": "中交第三航务工程勘察设计院有限公司",
-      "brand": "中交第三航务工程勘察设计院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://ccccltd.zhiye.com/campus/detail?jobAdId=1790d30f-a2ca-454b-979a-c50c0356cc69",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "工程咨询",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "交通运输"
-      ],
-      "graduation_requirement": "2027届校招三航院交通工程（技术经济岗）(J49413)\n2027届硕士及以上学历毕业生，交通运输工程、交通运输规划与管理、产业经济学、技术经济及管理等相关专业；",
-      "major_requirement": "2027届硕士及以上学历毕业生，交通运输工程、交通运输规划与管理、产业经济学、技术经济及管理等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "基本办公软件应用能力",
-        "相关专业软件",
-        "技术文档撰写能力"
-      ],
-      "posted_at": "2026-11-25T17:16:47",
-      "first_seen_at": "2026-11-25T20:36:21.967896",
-      "last_seen_at": "2026-12-23T20:38:48.806930"
-    },
-    {
-      "id": 1169889,
-      "title": "咨询师（材料方向）",
-      "company": "冶金工业规划研究院",
-      "brand": "冶金工业规划研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ULTi01BQopv2C9nxX3pEMVz.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228635148222992097",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "工程咨询",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "钢铁产品标准制修订及宣贯",
-        "标准文章撰写"
-      ],
-      "posted_at": "2026-11-25T14:45:33",
-      "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1172149,
-      "title": "AI应用咨询顾问（博士）",
-      "company": "中软信息技术创新有限公司",
-      "brand": "中软信息技术创新",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228634512215510753",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "IT咨询顾问",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "数学类",
-        "统计学",
-        "人工智能",
-        "计算机科学与技术",
-        "软件工程",
-        "信息安全",
-        "管理科学与工程类"
-      ],
-      "graduation_requirement": "应届博士、有咨询/数字化/AI落地经验博士均可",
-      "major_requirement": "计算机科学与技术、人工智能、软件工程、数学、统计学、管理科学与工程、信息安全等相关专业；理工科博士优先，具备业务+技术复合背景优先",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大语言模型",
-        "RAG检索增强",
-        "提示工程",
-        "Agent",
-        "知识图谱",
-        "向量库",
-        "主流开源/闭源大模型特性",
-        "技术选型",
-        "方案可行性论证",
-        "逻辑拆解",
-        "系统建模",
-        "复杂业务问题转化为AI可落地方案"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-23T19:19:42.839832"
-    },
-    {
-      "id": 1171725,
-      "title": "中文分析师（国别研究方向）",
-      "company": "中国经济信息社有限公司",
-      "brand": "中国经济信息社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=8ede24cb-236b-4d05-bf2c-ad2f5585c62c",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "经济学类",
-        "政治学类",
-        "区域国别学",
-        "交叉学科"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "区域国别学（1407）、（0502104TK）\n政治学类（0302）\n经济学类（02）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:02:23.916704"
-    },
-    {
-      "id": 1171724,
-      "title": "中文分析师（经济方向）",
-      "company": "中国经济信息社有限公司",
-      "brand": "中国经济信息社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://job.xinhua-news.cn/gw?jobID=f1fe02cf-6ea3-449b-92f8-48a8da74bad1",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "经济学类",
-        "经济学",
-        "金融学",
-        "政治学类",
-        "统计学",
-        "管理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "经济学（0201、0202）\n金融学（0251）\n政治学（0302）\n统计学（0714）\n管理学（120212041252）数字化等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大学英语六级425分及以上",
-        "雅思6分及以上",
-        "托福85分及以上"
-      ],
-      "posted_at": "2026-11-25T00:00:00",
-      "first_seen_at": "2026-11-25T19:50:18.628620",
-      "last_seen_at": "2026-12-11T12:03:35.516750"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     }
   ]
 }
