@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届校招，共 **60** 个，每天自动更新。
 
-最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -37,7 +37,9 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **中国电建** | **[低空规划专业设计师-南京(J10626)](https://jinliqiuzhi.com/jobs/1227680.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 南京 | 2026-12-25 | — |
+| **森特士兴集团** | **[【运营岗】绿色发展研究院-解决方案工程师](https://jinliqiuzhi.com/jobs/1232453.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-30 | — |
+| **中国电建** | **[电力系统规划工程师(J10608)](https://jinliqiuzhi.com/jobs/1231407.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-29 | — |
+| ↳ | **[低空规划专业设计师-南京(J10626)](https://jinliqiuzhi.com/jobs/1227680.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 南京 | 2026-12-25 | — |
 | ↳ | **[低空规划专业设计师-南京(J10626)](https://jinliqiuzhi.com/jobs/1227633.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 南京 | 2026-12-25 | — |
 | ↳ | **[资源规划岗-南京(J10630)](https://jinliqiuzhi.com/jobs/1225720.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 南京 | 2026-12-25 | — |
 | **致同会计师事务所** | **[咨询助理（校招）](https://jinliqiuzhi.com/jobs/1225557.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-25 | — |
@@ -79,13 +81,12 @@
 | ↳ | **[科技与产业研究岗](https://jinliqiuzhi.com/jobs/1184260.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-03 | — |
 | ↳ | **[情报研究岗](https://jinliqiuzhi.com/jobs/1184261.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-03 | — |
 | ↳ | **[企业诊断研究岗](https://jinliqiuzhi.com/jobs/1184255.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-03 | — |
-| **核工业理化工程研究院** | **[核理化院-情报研究岗(J31670)](https://jinliqiuzhi.com/jobs/1186785.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 天津 | 2026-12-01 | — |
-| **北电数智** | **[ESG岗](https://jinliqiuzhi.com/jobs/1186218.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-01 | — |
 
 ## 翻译
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **广州地铁集团** | **[驻哥伦比亚项目专员](https://jinliqiuzhi.com/jobs/1232769.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-30 | — |
 | **湖北航天工业学校** | **[翻译兼项目管理岗（法语）](https://jinliqiuzhi.com/jobs/1227344.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 武汉 | 2026-12-28 | — |
 | **中国对外贸易中心集团** | **[会务统筹](https://jinliqiuzhi.com/jobs/1226458.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 广州 | 2026-12-25 | — |
 | ↳ | **[展会服务](https://jinliqiuzhi.com/jobs/1226457.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 广州 | 2026-12-25 | — |
@@ -101,7 +102,6 @@
 | **中煤科工集团沈阳设计研究院** | **[国际工程翻译（蒙语）](https://jinliqiuzhi.com/jobs/1185647.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 沈阳 | 2026-12-03 | — |
 | ↳ | **[国际工程翻译（蒙语）](https://jinliqiuzhi.com/jobs/1184025.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 沈阳 | 2026-12-03 | — |
 | **国轩高科** | **[英语翻译(J16800)](https://jinliqiuzhi.com/jobs/1188059.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 合肥 | 2026-12-03 | — |
-| **中材科技风电叶片** | **[英语翻译](https://jinliqiuzhi.com/jobs/1184417.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 盐城 | 2026-12-01 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
