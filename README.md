@@ -1,8 +1,8 @@
 # 2027 咨询翻译法律校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届校招，共 **62** 个，每天自动更新。
+最近 30 天企业官网新发布的咨询翻译法律方向的校招岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届校招，共 **54** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>62</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_campus">锦鲤求职 · 咨询翻译法律校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>54</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_campus">锦鲤求职 · 咨询翻译法律校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_campus">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [咨询/调研](#咨询调研)（44）
-- [翻译](#翻译)（17）
+- [咨询/调研](#咨询调研)（40）
+- [翻译](#翻译)（13）
 - [律师](#律师)（1）
 
 ## 咨询/调研
@@ -78,10 +78,6 @@
 | **中国航天系统科学与工程研究院** | **[战略咨询研究](https://jinliqiuzhi.com/jobs/1194781.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-07 | — |
 | ↳ | **[科技情报研究](https://jinliqiuzhi.com/jobs/1194783.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-07 | — |
 | **北京北汽鹏龙汽车服务贸易** | **[战略规划与产业落地岗（动力电池循环利用方向）(J14542)](https://jinliqiuzhi.com/jobs/1195686.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-07 | — |
-| **隧道股份** | **[研究员](https://jinliqiuzhi.com/jobs/1191279.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 深圳 | 2026-12-03 | — |
-| **中国电科发展战略研究中心** | **[战略研究岗](https://jinliqiuzhi.com/jobs/1184257.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-03 | — |
-| ↳ | **[科技与产业研究岗](https://jinliqiuzhi.com/jobs/1184260.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-03 | — |
-| ↳ | **[情报研究岗](https://jinliqiuzhi.com/jobs/1184261.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-03 | — |
 
 ## 翻译
 
@@ -100,10 +96,6 @@
 | **中国交通建设股份有限公司轨道交通分公司** | **[2027届校招中交轨道事业部西班牙语、葡萄牙语等外语岗(J49531)](https://jinliqiuzhi.com/jobs/1209786.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-15 | — |
 | **宇信科技** | **[越南语翻译（驻外）(J13360)](https://jinliqiuzhi.com/jobs/1199931.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-09 | — |
 | **中国船舶集团汾西重工** | **[西班牙语翻译](https://jinliqiuzhi.com/jobs/1194293.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 无锡 | 2026-12-07 | — |
-| **中国水利电力对外** | **[2027届校招中国水利电力对外有限公司葡萄牙语岗(J49463)](https://jinliqiuzhi.com/jobs/1186451.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-03 | — |
-| **中煤科工集团沈阳设计研究院** | **[国际工程翻译（蒙语）](https://jinliqiuzhi.com/jobs/1185647.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 沈阳 | 2026-12-03 | — |
-| ↳ | **[国际工程翻译（蒙语）](https://jinliqiuzhi.com/jobs/1184025.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 沈阳 | 2026-12-03 | — |
-| **国轩高科** | **[英语翻译(J16800)](https://jinliqiuzhi.com/jobs/1188059.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_campus&utm_content=%E7%BF%BB%E8%AF%91)** | 合肥 | 2026-12-03 | — |
 
 ## 律师
 
